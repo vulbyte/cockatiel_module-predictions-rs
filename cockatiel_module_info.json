@@ -1,0 +1,44 @@
+{
+  "authority": 0,
+  "autostart": true,
+  "binary": {
+    "linux": {
+      "aarch64": "target/release/predictions",
+      "arm": "target/release/predictions",
+      "x86_64": "target/release/predictions"
+    },
+    "macos": {
+      "aarch64": "target/release/predictions",
+      "arm": "target/release/predictions",
+      "x86_64": "target/release/predictions"
+    },
+    "windows": {
+      "aarch64": "target/release/predictions.exe",
+      "arm": "target/release/predictions.exe",
+      "x86_64": "target/release/predictions.exe"
+    }
+  },
+  "build_command": "cargo",
+  "build_flags": [
+    "build",
+    "--release"
+  ],
+  "capabilities": "preprocess",
+  "command_flags": [
+    "run",
+    "--release"
+  ],
+  "credentials": [],
+  "description": "chat predictions \u2014 !prediction wager polls with parimutuel payouts and double-down chains",
+  "launch_command": "cargo",
+  "min_rank": 0,
+  "name": "predictions",
+  "permissions": [
+    "score:adjust",
+    "prediction:read-score"
+  ],
+  "price": 0,
+  "root_file": "./src/bin/predictions.rs",
+  "terminal": false,
+  "version": "0.1.0"
+}

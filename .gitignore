@@ -1,0 +1,12 @@
+/target
+/config.json
+.env
+.env.local
+dev-config.json
+.cockatiel_pb2_cache/
+*.db*
+*.log
+*.pem
+*.key
+state.json
+.DS_Store
